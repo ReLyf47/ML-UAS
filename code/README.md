@@ -6,6 +6,14 @@
 | 2. Peramalan ritel | Ilma Julianti | `RAW/Ritel_Mahasiswa/` | `prediksi_regresi.csv` |
 | 3. Segmentasi pelanggan | Pricilia Apriana | `RAW/Segmentasi_Mahasiswa/` | `cluster.csv` |
 
+## Memulai dari fork
+
+1. Buat fork dari branch `main` di [repo kelompok](https://github.com/ReLyf47/ML-UAS/fork). Clone fork ke komputer sendiri. Jalankan `git lfs install --local` di dalam clone.
+2. Buat branch untuk bagianmu, misalnya `git switch -c codex/ritel` atau `git switch -c codex/segmentasi`. Ekstrak hanya data bagianmu ke lokasi pada tabel.
+3. Gunakan seed 2027. Simpan skrip, notebook, `hasil.json`, dokumentasi dan catatan kontribusi di `code/ritel/` atau `code/segmentasi/`. Masing-masing direktori memerlukan `run.py` untuk eksperimen dan `report.py` untuk mencetak tabel serta analisis ke `bagian.pdf` menggunakan [layout.py](layout.py).
+4. Jalankan modul dari akar repo dengan Python dan paket yang tercantum di bawah. Untuk ritel gunakan `python code/ritel/run.py`, `python code/check.py ritel` dan `python code/ritel/report.py`. Untuk segmentasi ganti `ritel` dengan `segmentasi`.
+5. Commit direktori bagianmu dan CSV akhir di akar repo. Periksa `git lfs ls-files`, lalu buka PR dari fork ke `ReLyf47/ML-UAS:main`. Sertakan hasil validasi dan cara mengujinya. Koordinator menggabungkan laporan dan catatan kontribusi.
+
 ## Reproduksi
 
 Ekstrak setiap ZIP dosen ke direktori di tabel. Jalankan dari akar repo pada Linux dengan Python 3.12, OpenMP (`libgomp`) dan `uv`. Gunakan Git LFS untuk mengambil CSV dan PDF dari clone dengan `git lfs install --local` lalu `git lfs pull`. Data mentah tetap lokal. Perintah berikut menyiapkan lingkungan terisolasi, melatih ulang dari data dosen, memeriksa hasil dan membangun `laporan.pdf`.
