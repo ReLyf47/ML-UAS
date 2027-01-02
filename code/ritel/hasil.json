@@ -1,0 +1,866 @@
+{
+  "seed": 2027,
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "system": "Windows",
+  "python": "3.12.13",
+  "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)",
+  "packages": {
+    "numpy": "2.6.0",
+    "lightgbm": "4.7.0"
+  },
+  "audit": {
+    "train": {
+      "rows": 4736000,
+      "columns": 10,
+      "dtypes": {
+        "id": "string",
+        "awal_pekan": "date32[day]",
+        "cabang": "string",
+        "produk": "string",
+        "kategori": "string",
+        "harga_normal_rp": "int64",
+        "diskon_persen": "int64",
+        "pajangan_utama": "int64",
+        "acara_cabang": "int64",
+        "unit": "int64"
+      },
+      "missing_total": 0,
+      "duplicate_keys": 0,
+      "weeks": 148,
+      "pairs_per_week": 32000,
+      "start_date": "2022-01-03",
+      "end_date": "2024-10-28",
+      "harga_normal_rp": {
+        "mean": 46287.7031,
+        "std": 36778.8281,
+        "zero_pct": 0.0,
+        "min": 6000.0,
+        "p25": 20500.0,
+        "p50": 37000.0,
+        "p75": 61500.0,
+        "p95": 113000.0,
+        "p99": 187500.0,
+        "max": 285500.0,
+        "sum": 219218558976.0
+      },
+      "diskon_persen": {
+        "mean": 4.2324,
+        "std": 7.8047,
+        "zero_pct": 71.9754,
+        "min": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 5.0,
+        "p95": 20.0,
+        "p99": 30.0,
+        "max": 30.0,
+        "sum": 20044830.0
+      },
+      "promo_pct": 28.0246,
+      "pajangan_utama_pct": 12.8932,
+      "acara_cabang_pct": 13.9992,
+      "unit": {
+        "mean": 39.5082,
+        "std": 57.7303,
+        "zero_pct": 4.3246,
+        "min": 0.0,
+        "p25": 8.0,
+        "p50": 20.0,
+        "p75": 47.0,
+        "p95": 144.0,
+        "p99": 277.0,
+        "max": 2841.0,
+        "sum": 187110976.0
+      }
+    },
+    "validation": {
+      "rows": 128000,
+      "columns": 10,
+      "dtypes": {
+        "id": "string",
+        "awal_pekan": "date32[day]",
+        "cabang": "string",
+        "produk": "string",
+        "kategori": "string",
+        "harga_normal_rp": "int64",
+        "diskon_persen": "int64",
+        "pajangan_utama": "int64",
+        "acara_cabang": "int64",
+        "unit": "int64"
+      },
+      "missing_total": 0,
+      "duplicate_keys": 0,
+      "weeks": 4,
+      "pairs_per_week": 32000,
+      "start_date": "2024-11-04",
+      "end_date": "2024-11-25",
+      "harga_normal_rp": {
+        "mean": 48918.5,
+        "std": 38802.4727,
+        "zero_pct": 0.0,
+        "min": 6500.0,
+        "p25": 22000.0,
+        "p50": 39500.0,
+        "p75": 64625.0,
+        "p95": 117599.99999997672,
+        "p99": 195054.9999999712,
+        "max": 285500.0,
+        "sum": 6261568000.0
+      },
+      "diskon_persen": {
+        "mean": 4.2395,
+        "std": 7.8115,
+        "zero_pct": 71.8922,
+        "min": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 5.0,
+        "p95": 20.0,
+        "p99": 30.0,
+        "max": 30.0,
+        "sum": 542655.0
+      },
+      "promo_pct": 28.1078,
+      "pajangan_utama_pct": 12.8188,
+      "acara_cabang_pct": 14.8438,
+      "unit": {
+        "mean": 47.6806,
+        "std": 72.5033,
+        "zero_pct": 3.5773,
+        "min": 0.0,
+        "p25": 9.0,
+        "p50": 23.0,
+        "p75": 56.0,
+        "p95": 175.0,
+        "p99": 348.0,
+        "max": 2333.0,
+        "sum": 6103113.0
+      }
+    },
+    "test": {
+      "rows": 128000,
+      "columns": 9,
+      "dtypes": {
+        "id": "string",
+        "awal_pekan": "date32[day]",
+        "cabang": "string",
+        "produk": "string",
+        "kategori": "string",
+        "harga_normal_rp": "int64",
+        "diskon_persen": "int64",
+        "pajangan_utama": "int64",
+        "acara_cabang": "int64"
+      },
+      "missing_total": 0,
+      "duplicate_keys": 0,
+      "weeks": 4,
+      "pairs_per_week": 32000,
+      "start_date": "2024-12-02",
+      "end_date": "2024-12-23",
+      "harga_normal_rp": {
+        "mean": 48918.5,
+        "std": 38802.4727,
+        "zero_pct": 0.0,
+        "min": 6500.0,
+        "p25": 22000.0,
+        "p50": 39500.0,
+        "p75": 64625.0,
+        "p95": 117599.99999997672,
+        "p99": 195054.9999999712,
+        "max": 285500.0,
+        "sum": 6261568000.0
+      },
+      "diskon_persen": {
+        "mean": 4.2416,
+        "std": 7.8096,
+        "zero_pct": 71.9305,
+        "min": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 5.0,
+        "p95": 20.0,
+        "p99": 30.0,
+        "max": 30.0,
+        "sum": 542920.0
+      },
+      "promo_pct": 28.0695,
+      "pajangan_utama_pct": 12.9875,
+      "acara_cabang_pct": 18.75
+    }
+  },
+  "feature_groups": {
+    "base_count": 35,
+    "promo_count": 13,
+    "full_count": 48,
+    "base_features": [
+      "cabang_id",
+      "produk_id",
+      "kategori_id",
+      "horizon",
+      "week_of_year",
+      "month",
+      "woy_sin",
+      "woy_cos",
+      "harga_normal_rp",
+      "harga_rel_52w",
+      "last_1w",
+      "mean_4w",
+      "mean_8w",
+      "mean_13w",
+      "mean_26w",
+      "mean_52w",
+      "median_8w",
+      "median_26w",
+      "std_8w",
+      "std_26w",
+      "max_13w",
+      "trend_4_13",
+      "trend_4_52",
+      "trend_13_52",
+      "diff_4_26",
+      "zero_rate_13w",
+      "zero_rate_52w",
+      "same_week_ly",
+      "same_week_ly_3w",
+      "yoy_ratio",
+      "seasonal_ly_ratio",
+      "prod_mean_4w",
+      "store_mean_4w",
+      "cat_seasonal_ly",
+      "global_seasonal_ly"
+    ],
+    "promo_features": [
+      "diskon_persen",
+      "is_promo",
+      "pajangan_utama",
+      "acara_cabang",
+      "harga_efektif",
+      "harga_efektif_rel_52w",
+      "diskon_x_pajangan",
+      "diskon_x_acara",
+      "pajangan_x_acara",
+      "nonpromo_mean_8w",
+      "nonpromo_mean_26w",
+      "promo_lift_52w",
+      "diskon_x_mean8w"
+    ]
+  },
+  "training_design": {
+    "warmup_weeks": 52,
+    "train_blocks": 24,
+    "train_origins_first": "2023-01-02",
+    "train_origins_last": "2024-10-07",
+    "refit_blocks": 25,
+    "refit_rows": 3200000,
+    "refit_s": 97.6,
+    "sampling": "Tanpa sampling (seluruh 24 blok 4-pekan non-overlapping = 3.072.000 baris untuk validasi; 25 blok = 3.200.000 baris untuk refit final)."
+  },
+  "experiments": {
+    "Baseline 4 Pekan": {
+      "feature_set": "Rata-rata 4 pekan terakhir per (cabang, produk)",
+      "n_features": 1,
+      "params": "mean(7, 14, 21, 28 Okt 2024)",
+      "train_rows": 128000,
+      "metrics": {
+        "n": 128000,
+        "actual_sum": 6103113.0,
+        "pred_sum": 5359305.0,
+        "wape": 38.0364,
+        "mae": 18.136,
+        "rmse": 41.5686,
+        "bias": -5.811,
+        "bias_pct": -12.1874
+      },
+      "fit_s": 0.001,
+      "peak_mib": 2581.0,
+      "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)"
+    },
+    "Ridge Regression": {
+      "feature_set": "Penuh (tanpa produk_id OHE; log1p target + OHE cabang & kategori)",
+      "n_features": 47,
+      "params": "alpha=10.0, solver=cholesky, target=log1p(unit)",
+      "train_rows": 3072000,
+      "metrics": {
+        "n": 128000,
+        "actual_sum": 6103113.0,
+        "pred_sum": 5661903.67,
+        "wape": 25.5075,
+        "mae": 12.1621,
+        "rmse": 25.3515,
+        "bias": -3.4469,
+        "bias_pct": -7.2293
+      },
+      "fit_s": 50.14,
+      "peak_mib": 5203.3,
+      "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)"
+    },
+    "LightGBM Poisson": {
+      "feature_set": "Penuh (riwayat, kalender, harga, promosi)",
+      "n_features": 48,
+      "params": "objective=poisson, leaves=63, lr=0.05, rounds=400, bin=255, min_leaf=150, cat_smooth=50",
+      "train_rows": 3072000,
+      "metrics": {
+        "n": 128000,
+        "actual_sum": 6103113.0,
+        "pred_sum": 5902751.44,
+        "wape": 25.2948,
+        "mae": 12.0607,
+        "rmse": 24.9578,
+        "bias": -1.5653,
+        "bias_pct": -3.2829
+      },
+      "fit_s": 106.32,
+      "peak_mib": 5203.3,
+      "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)",
+      "top_features": [
+        {
+          "feature": "mean_52w",
+          "gain": 930331686.1
+        },
+        {
+          "feature": "nonpromo_mean_8w",
+          "gain": 179976833.9
+        },
+        {
+          "feature": "diskon_x_mean8w",
+          "gain": 79561278.5
+        },
+        {
+          "feature": "pajangan_utama",
+          "gain": 15284606.4
+        },
+        {
+          "feature": "mean_4w",
+          "gain": 13880474.1
+        },
+        {
+          "feature": "produk_id",
+          "gain": 13011663.7
+        },
+        {
+          "feature": "cat_seasonal_ly",
+          "gain": 12982694.7
+        },
+        {
+          "feature": "prod_mean_4w",
+          "gain": 10974959.2
+        },
+        {
+          "feature": "acara_cabang",
+          "gain": 7578448.0
+        },
+        {
+          "feature": "diskon_persen",
+          "gain": 6712638.7
+        },
+        {
+          "feature": "same_week_ly_3w",
+          "gain": 6648883.4
+        },
+        {
+          "feature": "mean_8w",
+          "gain": 2933957.4
+        }
+      ]
+    },
+    "LightGBM Tweedie": {
+      "feature_set": "Penuh (riwayat, kalender, harga, promosi)",
+      "n_features": 48,
+      "params": "objective=tweedie(p=1.25), leaves=63, lr=0.05, rounds=400, bin=255, min_leaf=150, cat_smooth=50",
+      "train_rows": 3072000,
+      "metrics": {
+        "n": 128000,
+        "actual_sum": 6103113.0,
+        "pred_sum": 5903598.59,
+        "wape": 25.3295,
+        "mae": 12.0772,
+        "rmse": 25.0492,
+        "bias": -1.5587,
+        "bias_pct": -3.2691
+      },
+      "fit_s": 88.62,
+      "peak_mib": 5203.3,
+      "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)",
+      "top_features": [
+        {
+          "feature": "mean_52w",
+          "gain": 367918449.6
+        },
+        {
+          "feature": "nonpromo_mean_8w",
+          "gain": 72053507.2
+        },
+        {
+          "feature": "diskon_x_mean8w",
+          "gain": 26334491.4
+        },
+        {
+          "feature": "prod_mean_4w",
+          "gain": 6783033.4
+        },
+        {
+          "feature": "produk_id",
+          "gain": 5972870.5
+        },
+        {
+          "feature": "pajangan_utama",
+          "gain": 5122792.2
+        },
+        {
+          "feature": "cat_seasonal_ly",
+          "gain": 4647454.2
+        },
+        {
+          "feature": "mean_4w",
+          "gain": 4340332.1
+        },
+        {
+          "feature": "same_week_ly_3w",
+          "gain": 3998582.3
+        },
+        {
+          "feature": "acara_cabang",
+          "gain": 2667174.5
+        },
+        {
+          "feature": "diskon_persen",
+          "gain": 2539242.2
+        },
+        {
+          "feature": "mean_8w",
+          "gain": 1699915.1
+        }
+      ]
+    },
+    "LightGBM Poisson (Tanpa Promo)": {
+      "feature_set": "Ablasi tanpa kelompok fitur promosi & turunannya",
+      "n_features": 35,
+      "params": "objective=poisson, leaves=63, lr=0.05, rounds=400, bin=255, min_leaf=150, cat_smooth=50",
+      "train_rows": 3072000,
+      "metrics": {
+        "n": 128000,
+        "actual_sum": 6103113.0,
+        "pred_sum": 5908766.38,
+        "wape": 34.0564,
+        "mae": 16.2383,
+        "rmse": 36.4903,
+        "bias": -1.5183,
+        "bias_pct": -3.1844
+      },
+      "fit_s": 77.78,
+      "peak_mib": 5203.3,
+      "hardware": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel (16 thread, 4 utas LightGBM)"
+    }
+  },
+  "selection": {
+    "primary_metric": "WAPE",
+    "best_by_wape": "LightGBM Poisson",
+    "best_by_mae": "LightGBM Poisson",
+    "best_by_rmse": "LightGBM Poisson",
+    "rmse_changes_winner": false,
+    "delta_vs_baseline_pp": -12.7416,
+    "ablation_promo_impact_pp": 8.7616
+  },
+  "error_analysis": {
+    "slow_seller_definition": "Pasangan (cabang, produk) dengan proporsi pekan penjualan nol >= kuartil ke-3 (Q3) selama 148 pekan data train.",
+    "slow_seller_threshold": 0.047297,
+    "slow_seller_pairs": 8075,
+    "slow_seller_val_rows": 32300,
+    "by_segment": {
+      "slow_sellers": {
+        "baseline": {
+          "n": 32300,
+          "actual_sum": 220785.0,
+          "pred_sum": 188804.0,
+          "wape": 57.2992,
+          "mae": 3.9167,
+          "rmse": 5.971,
+          "bias": -0.9901,
+          "bias_pct": -14.4851
+        },
+        "best": {
+          "n": 32300,
+          "actual_sum": 220785.0,
+          "pred_sum": 210852.56,
+          "wape": 44.8513,
+          "mae": 3.0658,
+          "rmse": 4.4512,
+          "bias": -0.3075,
+          "bias_pct": -4.4987
+        }
+      },
+      "other_products": {
+        "baseline": {
+          "n": 95700,
+          "actual_sum": 5882328.0,
+          "pred_sum": 5170501.0,
+          "wape": 37.3134,
+          "mae": 22.9352,
+          "rmse": 47.9491,
+          "bias": -7.4381,
+          "bias_pct": -12.1011
+        },
+        "best": {
+          "n": 95700,
+          "actual_sum": 5882328.0,
+          "pred_sum": 5691898.87,
+          "wape": 24.5607,
+          "mae": 15.0966,
+          "rmse": 28.7478,
+          "bias": -1.9899,
+          "bias_pct": -3.2373
+        }
+      },
+      "promo": {
+        "baseline": {
+          "n": 35978,
+          "actual_sum": 2367821.0,
+          "pred_sum": 1507862.5,
+          "wape": 43.5704,
+          "mae": 28.675,
+          "rmse": 64.4993,
+          "bias": -23.9023,
+          "bias_pct": -36.3186
+        },
+        "best": {
+          "n": 35978,
+          "actual_sum": 2367821.0,
+          "pred_sum": 2279583.84,
+          "wape": 24.7164,
+          "mae": 16.2666,
+          "rmse": 33.753,
+          "bias": -2.4525,
+          "bias_pct": -3.7265
+        }
+      },
+      "nonpromo": {
+        "baseline": {
+          "n": 92022,
+          "actual_sum": 3735292.0,
+          "pred_sum": 3851442.5,
+          "wape": 34.5284,
+          "mae": 14.0155,
+          "rmse": 27.8751,
+          "bias": 1.2622,
+          "bias_pct": 3.1095
+        },
+        "best": {
+          "n": 92022,
+          "actual_sum": 3735292.0,
+          "pred_sum": 3623167.59,
+          "wape": 25.6614,
+          "mae": 10.4163,
+          "rmse": 20.5184,
+          "bias": -1.2185,
+          "bias_pct": -3.0018
+        }
+      }
+    },
+    "by_horizon": {
+      "H1 (2024-11-04)": {
+        "baseline": {
+          "n": 32000,
+          "actual_sum": 1313709.0,
+          "pred_sum": 1339826.25,
+          "wape": 37.1616,
+          "mae": 15.2561,
+          "rmse": 31.5561,
+          "bias": 0.8162,
+          "bias_pct": 1.9881
+        },
+        "best": {
+          "n": 32000,
+          "actual_sum": 1313709.0,
+          "pred_sum": 1362869.74,
+          "wape": 25.0901,
+          "mae": 10.3003,
+          "rmse": 19.8054,
+          "bias": 1.5363,
+          "bias_pct": 3.7421
+        }
+      },
+      "H2 (2024-11-11)": {
+        "baseline": {
+          "n": 32000,
+          "actual_sum": 1366203.0,
+          "pred_sum": 1339826.25,
+          "wape": 37.6973,
+          "mae": 16.0944,
+          "rmse": 34.8287,
+          "bias": -0.8243,
+          "bias_pct": -1.9307
+        },
+        "best": {
+          "n": 32000,
+          "actual_sum": 1366203.0,
+          "pred_sum": 1411646.78,
+          "wape": 25.1608,
+          "mae": 10.7421,
+          "rmse": 21.0642,
+          "bias": 1.4201,
+          "bias_pct": 3.3263
+        }
+      },
+      "H3 (2024-11-18)": {
+        "baseline": {
+          "n": 32000,
+          "actual_sum": 1707998.0,
+          "pred_sum": 1339826.25,
+          "wape": 38.6161,
+          "mae": 20.6113,
+          "rmse": 48.7249,
+          "bias": -11.5054,
+          "bias_pct": -21.5557
+        },
+        "best": {
+          "n": 32000,
+          "actual_sum": 1707998.0,
+          "pred_sum": 1581439.53,
+          "wape": 25.314,
+          "mae": 13.5113,
+          "rmse": 28.8136,
+          "bias": -3.955,
+          "bias_pct": -7.4098
+        }
+      },
+      "H4 (2024-11-25)": {
+        "baseline": {
+          "n": 32000,
+          "actual_sum": 1715203.0,
+          "pred_sum": 1339826.25,
+          "wape": 38.3993,
+          "mae": 20.5821,
+          "rmse": 48.2582,
+          "bias": -11.7305,
+          "bias_pct": -21.8853
+        },
+        "best": {
+          "n": 32000,
+          "actual_sum": 1715203.0,
+          "pred_sum": 1546795.39,
+          "wape": 25.5391,
+          "mae": 13.689,
+          "rmse": 28.7295,
+          "bias": -5.2627,
+          "bias_pct": -9.8185
+        }
+      }
+    },
+    "by_category": {
+      "Dapur": {
+        "baseline": {
+          "n": 21376,
+          "actual_sum": 974400.0,
+          "pred_sum": 826786.0,
+          "wape": 36.581,
+          "mae": 16.675,
+          "rmse": 36.2842,
+          "bias": -6.9056,
+          "bias_pct": -15.1492
+        },
+        "best": {
+          "n": 21376,
+          "actual_sum": 974400.0,
+          "pred_sum": 925439.96,
+          "wape": 25.8517,
+          "mae": 11.7842,
+          "rmse": 23.8354,
+          "bias": -2.2904,
+          "bias_pct": -5.0246
+        }
+      },
+      "Dekorasi": {
+        "baseline": {
+          "n": 21376,
+          "actual_sum": 1065335.0,
+          "pred_sum": 960377.0,
+          "wape": 36.8324,
+          "mae": 18.3565,
+          "rmse": 41.01,
+          "bias": -4.9101,
+          "bias_pct": -9.8521
+        },
+        "best": {
+          "n": 21376,
+          "actual_sum": 1065335.0,
+          "pred_sum": 1042755.76,
+          "wape": 24.6551,
+          "mae": 12.2876,
+          "rmse": 24.9091,
+          "bias": -1.0563,
+          "bias_pct": -2.1194
+        }
+      },
+      "Hadiah": {
+        "baseline": {
+          "n": 21248,
+          "actual_sum": 1287795.0,
+          "pred_sum": 992502.0,
+          "wape": 40.5809,
+          "mae": 24.5952,
+          "rmse": 57.7794,
+          "bias": -13.8974,
+          "bias_pct": -22.9301
+        },
+        "best": {
+          "n": 21248,
+          "actual_sum": 1287795.0,
+          "pred_sum": 1219699.0,
+          "wape": 25.1386,
+          "mae": 15.236,
+          "rmse": 31.9976,
+          "bias": -3.2048,
+          "bias_pct": -5.2878
+        }
+      },
+      "Kamar": {
+        "baseline": {
+          "n": 21376,
+          "actual_sum": 1096114.0,
+          "pred_sum": 931030.0,
+          "wape": 37.5858,
+          "mae": 19.2732,
+          "rmse": 46.6419,
+          "bias": -7.7229,
+          "bias_pct": -15.0608
+        },
+        "best": {
+          "n": 21376,
+          "actual_sum": 1096114.0,
+          "pred_sum": 1035795.63,
+          "wape": 24.7126,
+          "mae": 12.6721,
+          "rmse": 27.3804,
+          "bias": -2.8218,
+          "bias_pct": -5.5029
+        }
+      },
+      "Meja": {
+        "baseline": {
+          "n": 21376,
+          "actual_sum": 966449.0,
+          "pred_sum": 985369.0,
+          "wape": 37.11,
+          "mae": 16.7781,
+          "rmse": 34.0388,
+          "bias": 0.8851,
+          "bias_pct": 1.9577
+        },
+        "best": {
+          "n": 21376,
+          "actual_sum": 966449.0,
+          "pred_sum": 969636.86,
+          "wape": 25.5444,
+          "mae": 11.5491,
+          "rmse": 22.3748,
+          "bias": 0.1491,
+          "bias_pct": 0.3299
+        }
+      },
+      "Penyimpanan": {
+        "baseline": {
+          "n": 21248,
+          "actual_sum": 713020.0,
+          "pred_sum": 663241.0,
+          "wape": 39.1772,
+          "mae": 13.1467,
+          "rmse": 26.4622,
+          "bias": -2.3428,
+          "bias_pct": -6.9814
+        },
+        "best": {
+          "n": 21248,
+          "actual_sum": 713020.0,
+          "pred_sum": 709424.22,
+          "wape": 26.328,
+          "mae": 8.8349,
+          "rmse": 16.5804,
+          "bias": -0.1692,
+          "bias_pct": -0.5043
+        }
+      }
+    },
+    "worst_case": {
+      "cabang": "C12",
+      "produk": "P42140",
+      "kategori": "Hadiah",
+      "awal_pekan": "2024-11-25",
+      "horizon": 4,
+      "harga_normal_rp": 23000,
+      "diskon_persen": 30,
+      "pajangan_utama": 0,
+      "acara_cabang": 0,
+      "hist_mean_4w": 564.5,
+      "hist_mean_13w": 468.46,
+      "hist_mean_52w": 373.48,
+      "hist_max_52w": 1256.0,
+      "hist_same_week_ly": 412.0,
+      "actual": 2114.0,
+      "prediction": 1290.33,
+      "abs_error": 823.67,
+      "signed_error": -823.67,
+      "direction": "underprediction",
+      "stock_impact": "potensi kekurangan stok (stockout)",
+      "wape_contribution_pp": 0.0135,
+      "share_of_total_abs_error_pct": 0.0534
+    }
+  },
+  "submission": {
+    "path": "prediksi_regresi.csv",
+    "rows": 128000,
+    "min": 1.074562,
+    "mean": 51.2435,
+    "p50": 25.7283,
+    "p95": 186.4105,
+    "max": 1792.7471,
+    "sum": 6559164.72
+  },
+  "restock_challenge": {
+    "newsvendor_critical_ratio": 0.8,
+    "safety_factor_pct": 24.11,
+    "policy_no_safety_stock": {
+      "total_order_units": 3645784.0,
+      "total_cartons": 567907,
+      "scenario_val_error": {
+        "total_cost_rp": 3038303211.0,
+        "overstock_cost_rp": 476810545.0,
+        "stockout_cost_rp": 2561492665.0,
+        "leftover_units": 476810.5,
+        "shortage_units": 640373.2,
+        "fill_rate_pct": 90.681
+      },
+      "scenario_plus10": {
+        "total_cost_rp": 2201558366.0,
+        "overstock_cost_rp": 34909118.0,
+        "stockout_cost_rp": 2166649248.0,
+        "leftover_units": 34909.1,
+        "shortage_units": 541662.3,
+        "fill_rate_pct": 92.493
+      },
+      "mc_50_mean_cost_rp": 3663935377.0
+    },
+    "policy_newsvendor_q80": {
+      "total_order_units": 5204244.0,
+      "total_cartons": 811990,
+      "scenario_val_error": {
+        "total_cost_rp": 2169770662.0,
+        "overstock_cost_rp": 1549872036.0,
+        "stockout_cost_rp": 619898626.0,
+        "leftover_units": 1549872.0,
+        "shortage_units": 154974.7,
+        "fill_rate_pct": 97.745
+      },
+      "scenario_plus10": {
+        "total_cost_rp": 1051706806.0,
+        "overstock_cost_rp": 1051706806.0,
+        "stockout_cost_rp": 0.0,
+        "leftover_units": 1051706.8,
+        "shortage_units": 0.0,
+        "fill_rate_pct": 100.0
+      },
+      "mc_50_mean_cost_rp": 2714472565.0
+    }
+  },
+  "peak_mib": 5203.3,
+  "seconds": 439.56
+}
